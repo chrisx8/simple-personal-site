@@ -1,23 +1,12 @@
 ---
 name: test
 
-on: # yamllint disable-line rule:truthy
+"on":
   push:
     branches-ignore: main
   pull_request:
 
 jobs:
-  lint:
-    name: Run lint checks
-    runs-on: ubuntu-latest
-    steps:
-      - name: Check out repo
-        uses: actions/checkout@v7.0.1
-      - name: Run pre-commit checks
-        uses: j178/prek-action@v3.1.2
-        with:
-          prek-version: latest-known
-
   test:
     name: Run tests
     runs-on: ubuntu-latest

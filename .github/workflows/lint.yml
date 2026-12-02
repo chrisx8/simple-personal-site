@@ -1,0 +1,27 @@
+---
+name: lint checks
+
+"on":
+  push:
+    branches-ignore: main
+  pull_request:
+
+jobs:
+  lint:
+    name: Run lint checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v7.0.1
+      - name: Install actionlint
+        env:
+          ACTIONLINT_VERSION: 1.7.12
+        run: |-
+          actionlint_release="https://github.com/rhysd/actionlint/releases/download/v${ACTIONLINT_VERSION}"
+          curl -fsSL "${actionlint_release}/actionlint_${ACTIONLINT_VERSION}_linux_amd64.tar.gz" \
+            | tar -xz -C "${RUNNER_TEMP}" actionlint
+          echo "${RUNNER_TEMP}" >> "${GITHUB_PATH}"
+      - name: Run prek checks
+        uses: j178/prek-action@v3.1.2
+        with:
+          prek-version: latest-known

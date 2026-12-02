@@ -3,25 +3,19 @@ name = "simple-personal-site"
 version = "1.0.0"
 requires-python = ">=3.11,<3.15"
 dependencies = [
-    "django~=5.2.19",
-    "django-minify-html~=1.14.0",
-    "django-solo~=2.8.0",
-    "gunicorn>=27.0.1,<28.0.0",
-    "mistune~=3.4.0",
-    "nh3~=0.3.8",
-    "pillow>=13.0.0,<14.0.0",
-    "psycopg2-binary>=2.9.13,<3.0.0",
-    "pygments>=2.21.0,<3.0.0",
-    "pymysql>=1.2.4,<2.0.0",
-    "python-dotenv>=1.2.4,<2.0.0",
-    "requests>=2.34.2,<3.0.0",
+  "django~=5.2.19",
+  "django-minify-html~=1.14.0",
+  "django-solo~=2.8.0",
+  "gunicorn>=27.0.1,<28.0.0",
+  "mistune~=3.4.0",
+  "nh3~=0.3.8",
+  "pillow>=13.0.0,<14.0.0",
+  "psycopg2-binary>=2.9.13,<3.0.0",
+  "pygments>=2.21.0,<3.0.0",
+  "pymysql>=1.2.4,<2.0.0",
+  "python-dotenv>=1.2.4,<2.0.0",
+  "requests>=2.34.2,<3.0.0",
 ]
-
-[tool.uv]
-exclude-newer = "P3D"
-
-[tool.uv.exclude-newer-package]
-certifi= false
 
 [tool.ruff]
 target-version = "py311"
@@ -31,3 +25,9 @@ extend-select = ["I", "UP"]
 
 [tool.ruff.lint.per-file-ignores]
 "**/migrations/*" = ["RUF012"]
+
+[tool.uv]
+exclude-newer = "P3D"
+
+[tool.uv.exclude-newer-package]
+certifi = false
