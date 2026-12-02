@@ -1,5 +1,6 @@
 from django.conf import settings
-from django.shortcuts import Http404, HttpResponseRedirect, render
+from django.http import Http404, HttpResponseRedirect
+from django.shortcuts import render
 
 from blog.models import Article
 from projects.models import Project

@@ -1,7 +1,8 @@
 import requests
 from django.conf import settings
 from django.core.mail import EmailMessage
-from django.shortcuts import Http404, HttpResponse, render
+from django.http import Http404, HttpResponse
+from django.shortcuts import render
 from django.template.loader import render_to_string
 
 from .forms import ContactForm

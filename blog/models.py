@@ -48,7 +48,9 @@ class Article(models.Model):
     def get_absolute_url(self):
         return reverse("view_article", kwargs={"article_id": self.article_id})
 
-    def save(self):
+    def save(
+        self, force_insert=False, force_update=False, using=None, update_fields=None
+    ):
         old_id = self.article_id
         # slugify title, get first 250 characters
         new_id = slugify(self.title)[:250]
@@ -59,7 +61,12 @@ class Article(models.Model):
                 Article.delete(Article.objects.get(article_id=old_id))
             except self.DoesNotExist:
                 pass
-        super().save()
+        super().save(
+            force_insert=force_insert,
+            force_update=force_update,
+            using=using,
+            update_fields=update_fields,
+        )
 
     def __str__(self):
         return self.title

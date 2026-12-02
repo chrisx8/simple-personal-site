@@ -49,11 +49,18 @@ class Message(models.Model):
     class Meta:
         ordering = ("-timestamp",)
 
-    def save(self):
+    def save(
+        self, force_insert=False, force_update=False, using=None, update_fields=None
+    ):
         # override subject if it's blank
         if not self.subject:
             self.subject = "(no subject)"
-        super().save(self)
+        super().save(
+            force_insert=force_insert,
+            force_update=force_update,
+            using=using,
+            update_fields=update_fields,
+        )
 
     def __str__(self):
         return self.subject

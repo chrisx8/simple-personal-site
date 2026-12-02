@@ -44,6 +44,13 @@ hooks = [
 ]
 
 [[repos]]
+repo = "https://github.com/astral-sh/ty-pre-commit"
+rev = "v1.0.0"
+hooks = [
+  { id = "ty", args = ["--locked"] },
+]
+
+[[repos]]
 repo = "https://github.com/rhysd/actionlint"
 rev = "v1.7.12"
 hooks = [

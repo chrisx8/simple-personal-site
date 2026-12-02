@@ -17,6 +17,11 @@ dependencies = [
   "requests>=2.34.2,<3.0.0",
 ]
 
+[dependency-groups]
+dev = [
+  "django-types>=0.24.0,<1",
+]
+
 [tool.ruff]
 target-version = "py311"
 

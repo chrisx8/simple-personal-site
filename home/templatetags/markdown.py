@@ -5,21 +5,21 @@ import nh3
 from django import template
 from django.utils.text import slugify
 from pygments import highlight
-from pygments.formatters import HtmlFormatter
+from pygments.formatters.html import HtmlFormatter
 from pygments.lexers import get_lexer_by_name
 
 register = template.Library()
 
 
 class SPSRenderer(mistune.HTMLRenderer):
-    def block_code(self, code, lang=None):
+    def block_code(self, code, lang=None):  # ty: ignore
         if not lang:
             return f"\n<pre><code>{mistune.escape(code)}</code></pre>\n"
         lexer = get_lexer_by_name(lang, stripall=True)
         formatter = HtmlFormatter()
         return highlight(code, lexer, formatter)
 
-    def heading(self, text, level):
+    def heading(self, text, level, **attrs) -> str:
         # remove html tags and slugify title
         HTML_TAG_RE = re.compile(r"<[^>]+>")
         id_tag = slugify(HTML_TAG_RE.sub("", text))

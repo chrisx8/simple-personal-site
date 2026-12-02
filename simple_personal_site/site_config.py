@@ -25,7 +25,7 @@ def get_site_config():
     # build config dict
     config = {
         "DEBUG": str_to_bool(environ.get("DEBUG")),
-        "ALLOWED_HOSTS": environ.get("ALLOWED_HOSTS").split(","),
+        "ALLOWED_HOSTS": environ.get("ALLOWED_HOSTS", "").split(","),
         "SITE_SSL": str_to_bool(environ.get("SITE_SSL")),
         "DB_TYPE": environ.get("DB_TYPE"),
         "DB_NAME": environ.get("DB_NAME"),
