@@ -19,7 +19,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-  "django-types>=0.24.0,<1",
+  "django-types>=0.25.0,<1",
 ]
 
 [tool.ruff]
