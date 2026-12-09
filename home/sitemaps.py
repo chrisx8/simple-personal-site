@@ -9,5 +9,5 @@ class SiteSitemap(Sitemap):
     def items(self):
         return ["homepage", "blog", "projects"]
 
-    def location(self, obj):
-        return reverse(obj)
+    def location(self, item):
+        return reverse(item)

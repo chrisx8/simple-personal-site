@@ -45,7 +45,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ty-pre-commit"
-rev = "v1.2.0"
+rev = "v1.3.0"
 hooks = [
   { id = "ty", args = ["--locked"] },
 ]
@@ -62,5 +62,5 @@ repo = "https://github.com/tombi-toml/tombi-pre-commit"
 rev = "v1.11.4"
 hooks = [
   { id = "tombi-lint" },
-  { id = "tombi-format" },
+  { id = "tombi-format", exclude = '^uv\.lock$' },
 ]
