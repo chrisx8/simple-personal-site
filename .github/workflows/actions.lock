@@ -5,8 +5,8 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
-        - 'redhat-actions/buildah-build@v3.2.0'
-        - 'redhat-actions/push-to-registry@v3.0.0'
+        - 'redhat-actions/buildah-build@v3.1.0'
+        - 'redhat-actions/push-to-registry@v3.0.1'
     '.github/workflows/dependency_review.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
@@ -40,8 +40,8 @@ dependencies:
         commit: 'sha1-fe349219661724c38ee6c7c550cf888f5516b32e'
         owner_id: 73898017
         repo_id: 312595426
-    'redhat-actions/push-to-registry@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-94ade333c38ecc0e60e94785125d9a52ca423b37'
+    'redhat-actions/push-to-registry@v3.0.1':
+        ref: 'v3.0.1'
+        commit: 'sha1-8574edeb4472e7345a0730cd12948183718000d3'
         owner_id: 73898017
         repo_id: 312602617
