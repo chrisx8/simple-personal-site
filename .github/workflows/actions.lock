@@ -6,10 +6,13 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'redhat-actions/buildah-build@v3.2.0'
-        - 'redhat-actions/push-to-registry@v3.0.0'
+        - 'redhat-actions/push-to-registry@v3.0.1'
     '.github/workflows/dependency_review.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/dependency-review-action@v5.0.1'
+    '.github/workflows/lint.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'j178/prek-action@v3.1.2'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -35,13 +38,18 @@ dependencies:
         commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
+    'j178/prek-action@v3.1.2':
+        ref: 'v3.1.2'
+        commit: 'sha1-ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2'
+        owner_id: 10510431
+        repo_id: 1052387486
     'redhat-actions/buildah-build@v3.2.0':
         ref: 'v3.2.0'
         commit: 'sha1-fe349219661724c38ee6c7c550cf888f5516b32e'
         owner_id: 73898017
         repo_id: 312595426
-    'redhat-actions/push-to-registry@v3.0.0':
-        ref: 'v3.0.0'
-        commit: 'sha1-94ade333c38ecc0e60e94785125d9a52ca423b37'
+    'redhat-actions/push-to-registry@v3.0.1':
+        ref: 'v3.0.1'
+        commit: 'sha1-8574edeb4472e7345a0730cd12948183718000d3'
         owner_id: 73898017
         repo_id: 312602617
