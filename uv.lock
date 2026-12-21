@@ -158,16 +158,16 @@ wheels = [
 
 [[package]]
 name = "django-minify-html"
-version = "1.14.0"
+version = "1.15.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "django" },
     { name = "minify-html" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6f/aa/28cc8441ebe49d96b4c6727eb834ec949ac23865f56297b9cef54032ba75/django_minify_html-1.14.0.tar.gz", hash = "sha256:43c1c31c353ed40acfed4ddc15663bc6892c7745b09172e767dc944577e6241a", size = 10540, upload-time = "2025-10-27T14:44:31.259Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e9/f0/9013f0590eefea73d62a87ee611cf42090da9a780753e2d2d47965892345/django_minify_html-1.15.1.tar.gz", hash = "sha256:2d42bd8278e162ad2071f0fe2fa7496cb9b673913426d13a2bb94378eb977efb", size = 7062, upload-time = "2026-12-15T22:36:18.452Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1b/bb/75ecbfe437ada94d2a60fccb85cf508b39468801cda5cc1cb9a777484f21/django_minify_html-1.14.0-py3-none-any.whl", hash = "sha256:0b9d1151979c40b79b879fe86b5a843c156ad39a7c5be8ff10b0db4e76673eec", size = 7086, upload-time = "2025-10-27T14:44:29.772Z" },
+    { url = "https://files.pythonhosted.org/packages/6f/85/e8d84e13cb29cacca48ce11b44cec65a1f74f24672f5b16eec9ec1825da0/django_minify_html-1.15.1-py3-none-any.whl", hash = "sha256:3a62c3ffacee0b8b3961f6bdd1aa203fae3c8473d2b06138b35885a9c8f862b7", size = 7289, upload-time = "2026-12-15T22:36:17.439Z" },
 ]
 
 [[package]]
@@ -487,7 +487,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "django", specifier = "~=5.2.20" },
-    { name = "django-minify-html", specifier = "~=1.14.0" },
+    { name = "django-minify-html", specifier = "~=1.15.1" },
     { name = "django-solo", specifier = "~=2.8.0" },
     { name = "gunicorn", specifier = ">=27.0.1,<28.0.0" },
     { name = "mistune", specifier = "~=3.4.0" },
