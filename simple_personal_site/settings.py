@@ -153,12 +153,7 @@ if ADMIN_URL:
 
 # DEBUG defaults to False. Set environment variable DEBUG=TRUE to enable debug
 # SECURITY WARNING: don't run with debug turned on in production!
-if config["DEBUG"]:
-    DEBUG = True
-else:
-    DEBUG = False
-    INSTALLED_APPS.append("django_minify_html")
-    MIDDLEWARE.append("django_minify_html.middleware.MinifyHtmlMiddleware")
+DEBUG = config["DEBUG"]
 
 # Use REMOTE_USER header for authentication
 REMOTE_USER_HEADER = config["REMOTE_USER_HEADER"]

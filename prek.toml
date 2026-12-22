@@ -37,7 +37,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ruff-pre-commit"
-rev = "v0.17.7"
+rev = "v0.17.8"
 hooks = [
   { id = "ruff-check", args = ["--fix"] },
   { id = "ruff-format" },
@@ -45,7 +45,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/ty-pre-commit"
-rev = "v1.4.0"
+rev = "v1.5.0"
 hooks = [
   { id = "ty", args = ["--locked"] },
 ]
@@ -59,7 +59,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/tombi-toml/tombi-pre-commit"
-rev = "v1.12.0"
+rev = "v1.12.1"
 hooks = [
   { id = "tombi-lint" },
   { id = "tombi-format", exclude = '^uv\.lock$' },
