@@ -59,7 +59,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/tombi-toml/tombi-pre-commit"
-rev = "v1.12.1"
+rev = "v1.12.4"
 hooks = [
   { id = "tombi-lint" },
   { id = "tombi-format", exclude = '^uv\.lock$' },
